@@ -8,6 +8,7 @@
 <small><span style="color:#E63946; font-weight:bold;">*</span> indicates corresponding authors</small>
 
 [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2508.04424)
+[![中文版](https://img.shields.io/badge/Paper-中文版-c0392b.svg)](paper/COR-zh.pdf)
 [![PyTorch](assets/badges/pytorch.svg)](https://pytorch.org/)
 [![Hugging Face Dataset](assets/badges/hf-dataset.svg)](https://huggingface.co/datasets/TongWang-NJ/COR_Bench_V1)
 [![Hugging Face Model](assets/badges/hf-checkpoint.svg)](https://huggingface.co/TongWang-NJ/CORE_COR_Bench_V1)
