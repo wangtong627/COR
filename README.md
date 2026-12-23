@@ -7,6 +7,7 @@
 <sup>1</sup> Southeast University, <sup>2</sup> Mohamed Bin Zayed University of Artificial Intelligence  
 <small><span style="color:#E63946; font-weight:bold;">*</span> indicates corresponding authors</small>
 
+[![Project Page](assets/badges/project-page.svg)](https://wangtong627.github.io/COR/)
 [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2508.04424)
 [![中文版](https://img.shields.io/badge/Paper-中文版-c0392b.svg)](paper/COR-zh.pdf)
 [![PyTorch](assets/badges/pytorch.svg)](https://pytorch.org/)
